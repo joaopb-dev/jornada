@@ -268,3 +268,6 @@ media/
 
 # Capturas de tela locais (material de apresentação/demonstração)
 /telas/
+
+# Atalho local da raiz para telas/iniciar-servidores.sh (também ignorado)
+/iniciar-servidores.sh
